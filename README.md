@@ -79,4 +79,17 @@ No signup required—just paste your notes and share the link.
 
 ---
 
+## Free Multilingual Guides & Scenario Templates (2026)
+
+- **Friends (EN):** [Free Online Friend Advent Calendar Maker](https://heyadvent.com/ideas/friend-advent-calendar)
+- **Couples (EN):** [Digital Advent Calendar for Couples](https://heyadvent.com/ideas/couples-advent-calendar)
+- **Long-Distance Friends (EN):** [Long-Distance Friendship Advent Calendar](https://heyadvent.com/ideas/long-distance-friends)
+- **Office & Remote Teams (EN):** [Free Secret Santa Online Advent Calendar](https://heyadvent.com/ideas/secret-santa-office)
+- **Virtual Maker (EN):** [Virtual Advent Calendar Maker](https://heyadvent.com/ideas/virtual-advent-calendar-maker)
+- **Deutsch (DE):** [Adventskalender online erstellen kostenlos](https://heyadvent.com/ideas/adventskalender-online-erstellen)
+- **Français (FR):** [Calendrier de l'Avent en ligne gratuit entre amis](https://heyadvent.com/ideas/calendrier-avent-en-ligne-amis)
+- **Español (ES):** [Calendario de Adviento virtual gratis para amigos](https://heyadvent.com/ideas/calendario-adviento-virtual-amigos)
+
+---
+
 *Repository for friend-advent-calendar-ideas-2026. Contributions welcome via pull request.*
